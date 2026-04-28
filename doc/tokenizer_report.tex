@@ -1,0 +1,182 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{listings}
+\usepackage{hyperref}
+\usepackage{amsmath}
+\usepackage{caption}
+
+\definecolor{blue_tok}{HTML}{4C72B0}
+\definecolor{orange_tok}{HTML}{DD8452}
+\definecolor{gray_tok}{HTML}{999999}
+
+\lstset{
+  basicstyle=\ttfamily\small,
+  breaklines=true,
+  frame=single,
+  backgroundcolor=\color{gray!10},
+}
+
+\title{CS785 Project 3 --- Task 1: Tokenizer Comparison\\[4pt]
+\large DistilGPT-2 (BPE) vs.\ DistilBERT (WordPiece)}
+\author{Bonian}
+\date{\today}
+
+\begin{document}
+\maketitle
+
+%----------------------------------------------------------------------
+\section{Chosen Input Text}
+
+The following quote from \textit{The Lord of the Rings} (spoken by Gandalf) was chosen because it satisfies all required criteria:
+
+\begin{quote}
+\textit{``A wizard is never late, Frodo Baggins, nor is he early; he arrives precisely when he means to. Even the very wise cannot see all ends.''}
+\end{quote}
+
+\begin{itemize}
+  \item \textbf{Proper nouns:} \texttt{Frodo}, \texttt{Baggins}
+  \item \textbf{Punctuation:} commas (\texttt{,}), semicolon (\texttt{;}), periods (\texttt{.})
+  \item \textbf{Uncommon words:} \texttt{Frodo}, \texttt{Baggins} (fictional names rarely seen in training data)
+\end{itemize}
+
+%----------------------------------------------------------------------
+\section{Tokenization Results}
+
+\subsection{GPT-2 BPE Tokenizer (33 tokens)}
+
+GPT-2 uses \textbf{Byte-Pair Encoding (BPE)}, a case-sensitive subword algorithm.
+The special character \texttt{\.{G}} (shown as \texttt{[SP]}) marks the beginning of a new word by encoding the preceding space \emph{into} the token itself.
+
+\begin{table}[h]
+\centering
+\caption{GPT-2 BPE tokens for the input sentence.}
+\small
+\begin{tabular}{rl|rl|rl}
+\toprule
+\# & Token & \# & Token & \# & Token \\
+\midrule
+ 0 & \texttt{A}         &11 & \texttt{[SP]nor}       &22 & \texttt{[SP]to}       \\
+ 1 & \texttt{[SP]wizard} &12 & \texttt{[SP]is}        &23 & \texttt{.}            \\
+ 2 & \texttt{[SP]is}     &13 & \texttt{[SP]he}        &24 & \texttt{[SP]Even}     \\
+ 3 & \texttt{[SP]never}  &14 & \texttt{[SP]early}     &25 & \texttt{[SP]the}      \\
+ 4 & \texttt{[SP]late}   &15 & \texttt{;}             &26 & \texttt{[SP]very}     \\
+ 5 & \texttt{,}          &16 & \texttt{[SP]he}        &27 & \texttt{[SP]wise}     \\
+ 6 & \textcolor{orange_tok}{\texttt{[SP]Fro}} &17 & \texttt{[SP]arrives}   &28 & \texttt{[SP]cannot}   \\
+ 7 & \textcolor{orange_tok}{\texttt{do}}      &18 & \texttt{[SP]precisely} &29 & \texttt{[SP]see}      \\
+ 8 & \textcolor{orange_tok}{\texttt{[SP]Bagg}}&19 & \texttt{[SP]when}      &30 & \texttt{[SP]all}      \\
+ 9 & \textcolor{orange_tok}{\texttt{ins}}     &20 & \texttt{[SP]he}        &31 & \texttt{[SP]ends}     \\
+10 & \texttt{,}          &21 & \texttt{[SP]means}     &32 & \texttt{.}            \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\textbf{Key observations:}
+\begin{itemize}
+  \item Common words (\texttt{wizard}, \texttt{never}, \texttt{precisely}) are kept as single tokens.
+  \item The proper noun \texttt{Frodo} is split into \textcolor{orange_tok}{\texttt{Fro}}$\,|\,$\textcolor{orange_tok}{\texttt{do}} and \texttt{Baggins} into \textcolor{orange_tok}{\texttt{Bagg}}$\,|\,$\textcolor{orange_tok}{\texttt{ins}} because these names are rare in the training corpus.
+  \item Capitalization is \textbf{preserved}: \texttt{Fro} $\neq$ \texttt{fro}, \texttt{Even} $\neq$ \texttt{even}.
+\end{itemize}
+
+\subsection{BERT WordPiece Tokenizer (36 tokens)}
+
+DistilBERT uses \textbf{WordPiece}, a subword algorithm that:
+\begin{enumerate}
+  \item Lowercases all input (uncased model).
+  \item Splits on whitespace first, then breaks unknown words into sub-pieces prefixed with \texttt{\#\#}.
+  \item Wraps every sequence with special tokens \texttt{[CLS]} and \texttt{[SEP]}.
+\end{enumerate}
+
+\begin{table}[h]
+\centering
+\caption{BERT WordPiece tokens for the input sentence.}
+\small
+\begin{tabular}{rl|rl|rl}
+\toprule
+\# & Token & \# & Token & \# & Token \\
+\midrule
+ 0 & \textcolor{gray_tok}{\texttt{[CLS]}} & 12 & \texttt{,}        & 24 & \texttt{to}    \\
+ 1 & \texttt{a}             & 13 & \texttt{nor}      & 25 & \texttt{.}     \\
+ 2 & \texttt{wizard}        & 14 & \texttt{is}       & 26 & \texttt{even}  \\
+ 3 & \texttt{is}            & 15 & \texttt{he}       & 27 & \texttt{the}   \\
+ 4 & \texttt{never}         & 16 & \texttt{early}    & 28 & \texttt{very}  \\
+ 5 & \texttt{late}          & 17 & \texttt{;}        & 29 & \texttt{wise}  \\
+ 6 & \texttt{,}             & 18 & \texttt{he}       & 30 & \texttt{cannot}\\
+ 7 & \textcolor{orange_tok}{\texttt{fr}}     & 19 & \texttt{arrives}  & 31 & \texttt{see}   \\
+ 8 & \textcolor{orange_tok}{\texttt{\#\#od}} & 20 & \texttt{precisely}& 32 & \texttt{all}   \\
+ 9 & \textcolor{orange_tok}{\texttt{\#\#o}}  & 21 & \texttt{when}     & 33 & \texttt{ends}  \\
+10 & \textcolor{orange_tok}{\texttt{bag}}    & 22 & \texttt{he}       & 34 & \texttt{.}     \\
+11 & \textcolor{orange_tok}{\texttt{\#\#gins}}& 23& \texttt{means}    & 35 & \textcolor{gray_tok}{\texttt{[SEP]}} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\textbf{Key observations:}
+\begin{itemize}
+  \item \texttt{Frodo} $\rightarrow$ \textcolor{orange_tok}{\texttt{fr}}$\,|\,$\textcolor{orange_tok}{\texttt{\#\#od}}$\,|\,$\textcolor{orange_tok}{\texttt{\#\#o}} (3 pieces vs.\ GPT-2's 2 pieces).
+  \item \texttt{Baggins} $\rightarrow$ \textcolor{orange_tok}{\texttt{bag}}$\,|\,$\textcolor{orange_tok}{\texttt{\#\#gins}} (2 pieces, same as GPT-2 but with different split boundaries).
+  \item All text is lowercased: \texttt{Frodo}~$\rightarrow$~\texttt{frodo}, \texttt{Even}~$\rightarrow$~\texttt{even}.
+\end{itemize}
+
+%----------------------------------------------------------------------
+\section{Visual Comparison}
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.95\textwidth]{tokenizer_comparison.png}
+\caption{Side-by-side token visualization. Blue bars indicate word-initial tokens (or standalone words); orange bars indicate subword continuations; gray bars indicate special tokens.}
+\label{fig:comparison}
+\end{figure}
+
+%----------------------------------------------------------------------
+\section{Comparative Analysis}
+
+\begin{table}[h]
+\centering
+\caption{Summary of differences between the two tokenizers.}
+\begin{tabular}{lll}
+\toprule
+\textbf{Aspect} & \textbf{GPT-2 (BPE)} & \textbf{BERT (WordPiece)} \\
+\midrule
+Total tokens       & 33                    & 36 (incl.\ {[CLS]}, {[SEP]}) \\
+Casing             & Case-sensitive        & All lowercased \\
+Space encoding     & \texttt{\.{G}} prefix on token & Not encoded; split on whitespace \\
+Subword marker     & None (continuation has no prefix) & \texttt{\#\#} prefix \\
+Special tokens     & None                  & \texttt{[CLS]} and \texttt{[SEP]} \\
+``Frodo'' split    & \texttt{Fro|do} (2)   & \texttt{fr|od|o} (3) \\
+``Baggins'' split  & \texttt{Bagg|ins} (2) & \texttt{bag|gins} (2) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+%----------------------------------------------------------------------
+\section{Explanation for Non-Experts}
+
+A \textbf{tokenizer} is like a text chopper: it breaks a sentence into small pieces (called \textit{tokens}) that the AI model can process. Think of it like a child sounding out a long, unfamiliar word syllable by syllable.
+
+\begin{description}
+  \item[Spaces.] GPT-2 glues the space to the \emph{front} of each new word, so ``\textvisiblespace wizard'' is one token. BERT simply removes all spaces first and uses whitespace only as a word boundary.
+
+  \item[Unfamiliar words.] Common English words like ``wizard'', ``never'', and ``precisely'' stay whole in both tokenizers. But fictional names like ``Frodo'' and ``Baggins'' are rare in the training data, so both tokenizers must break them into smaller fragments. It is like encountering a foreign word you have never seen and trying to read it piece by piece.
+
+  \item[Capitalization.] GPT-2 keeps capital letters intact (``Frodo'' starts with a capital \texttt{F}), so it can tell proper nouns apart from common words. BERT converts everything to lowercase first, so ``Frodo'' and ``frodo'' look identical---the model loses the ability to distinguish names from ordinary words by capitalization alone.
+
+  \item[Punctuation.] Both tokenizers pull punctuation marks (commas, semicolons, periods) out as separate tokens. This lets the model learn that punctuation carries grammatical meaning independently of the surrounding words.
+
+  \item[Special tokens.] BERT wraps every sentence with \texttt{[CLS]} (``start here'') and \texttt{[SEP]} (``end here'') bookmarks. GPT-2 adds nothing---it simply reads from left to right without any wrapper.
+\end{description}
+
+%----------------------------------------------------------------------
+\section{Conclusion}
+
+The two tokenizers represent fundamentally different design philosophies:
+\begin{itemize}
+  \item \textbf{GPT-2 BPE} is case-sensitive, encodes spaces as part of the token, and adds no special markers---optimized for left-to-right text generation.
+  \item \textbf{BERT WordPiece} is case-insensitive, strips spaces, uses \texttt{\#\#} to mark sub-pieces, and bookends with \texttt{[CLS]/[SEP]}---optimized for bidirectional understanding tasks.
+\end{itemize}
+
+Both struggle with rare proper nouns (``Frodo'', ``Baggins''), splitting them into 2--3 subword fragments. This fragmentation can affect the model's ability to treat names as coherent units, which is an important consideration when working with domain-specific or fantasy text.
+
+\end{document}

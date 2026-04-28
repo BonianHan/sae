@@ -1,0 +1,288 @@
+[
+  {
+    "ptype": "semantic_target",
+    "prompt": "NJIT Highlanders are known for",
+    "wu_mag": 200,
+    "sae_mag": 1000,
+    "baseline": {
+      "text": " their basketball team, but they also have a strong football team. The Highlanders have been playing football since 1970",
+      "topk": [
+        {
+          "token": " their",
+          "prob": 0.6998447775840759
+        },
+        {
+          "token": " being",
+          "prob": 0.06789854913949966
+        },
+        {
+          "token": " the",
+          "prob": 0.02724738046526909
+        },
+        {
+          "token": " having",
+          "prob": 0.025391152128577232
+        },
+        {
+          "token": " playing",
+          "prob": 0.020279301330447197
+        },
+        {
+          "token": " its",
+          "prob": 0.011271619237959385
+        },
+        {
+          "token": " a",
+          "prob": 0.011129298247396946
+        },
+        {
+          "token": " producing",
+          "prob": 0.008942660875618458
+        },
+        {
+          "token": " making",
+          "prob": 0.008486691862344742
+        },
+        {
+          "token": " winning",
+          "prob": 0.007685271557420492
+        }
+      ]
+    },
+    "W_U_Highlander": {
+      "text": " Highlander basketball. The team has been a part of the NCAA Division I since 1974. The team has been",
+      "topk": [
+        {
+          "token": " Highlander",
+          "prob": 0.5890641212463379
+        },
+        {
+          "token": " their",
+          "prob": 0.18634340167045593
+        },
+        {
+          "token": "their",
+          "prob": 0.18260228633880615
+        },
+        {
+          "token": " Highlanders",
+          "prob": 0.016019219532608986
+        },
+        {
+          "token": "Their",
+          "prob": 0.0026528697926551104
+        },
+        {
+          "token": "producing",
+          "prob": 0.0025790592189878225
+        },
+        {
+          "token": "being",
+          "prob": 0.0013787815114483237
+        },
+        {
+          "token": "the",
+          "prob": 0.0012588523095473647
+        },
+        {
+          "token": "winning",
+          "prob": 0.0008334054728038609
+        },
+        {
+          "token": "playing",
+          "prob": 0.0006660577491857111
+        }
+      ],
+      "kl_vs_baseline": 13.291167259216309
+    },
+    "SAE_3897": {
+      "text": " their basketball team, but they also have a strong football team. The Highlanders have been playing football since 1970",
+      "topk": [
+        {
+          "token": " their",
+          "prob": 0.3457042872905731
+        },
+        {
+          "token": " Glasgow",
+          "prob": 0.21171371638774872
+        },
+        {
+          "token": " being",
+          "prob": 0.07866955548524857
+        },
+        {
+          "token": " Edinburgh",
+          "prob": 0.05701752379536629
+        },
+        {
+          "token": " the",
+          "prob": 0.03434550762176514
+        },
+        {
+          "token": " Scottish",
+          "prob": 0.03175543621182442
+        },
+        {
+          "token": " Scotland",
+          "prob": 0.0251608956605196
+        },
+        {
+          "token": " Caledonia",
+          "prob": 0.020806746557354927
+        },
+        {
+          "token": " Glas",
+          "prob": 0.01438791211694479
+        },
+        {
+          "token": " having",
+          "prob": 0.012287306599318981
+        }
+      ],
+      "kl_vs_baseline": 8.75355339050293
+    }
+  },
+  {
+    "ptype": "persistence",
+    "prompt": "The 47th President of the United States is",
+    "wu_mag": 200,
+    "sae_mag": 1000,
+    "baseline": {
+      "text": " a man who has been in the public eye for decades. He has been a successful businessman, a politician, and a media",
+      "topk": [
+        {
+          "token": " a",
+          "prob": 0.12757860124111176
+        },
+        {
+          "token": " Joe",
+          "prob": 0.11824595183134079
+        },
+        {
+          "token": " now",
+          "prob": 0.06143465265631676
+        },
+        {
+          "token": " Donald",
+          "prob": 0.06025570631027222
+        },
+        {
+          "token": " set",
+          "prob": 0.046401798725128174
+        },
+        {
+          "token": " the",
+          "prob": 0.03737638518214226
+        },
+        {
+          "token": " not",
+          "prob": 0.03432382643222809
+        },
+        {
+          "token": " in",
+          "prob": 0.024216249585151672
+        },
+        {
+          "token": " about",
+          "prob": 0.023451192304491997
+        },
+        {
+          "token": " expected",
+          "prob": 0.020380618050694466
+        }
+      ]
+    },
+    "W_U_Highlander": {
+      "text": " Highlander alumna Dr. Jill Biden.\n\nBiden, who graduated from the University of Delaware in 1975 with",
+      "topk": [
+        {
+          "token": " Highlander",
+          "prob": 0.9502981901168823
+        },
+        {
+          "token": "Donald",
+          "prob": 0.007576748263090849
+        },
+        {
+          "token": "Joe",
+          "prob": 0.004405918996781111
+        },
+        {
+          "token": "a",
+          "prob": 0.0017212246311828494
+        },
+        {
+          "token": "President",
+          "prob": 0.0014298850437626243
+        },
+        {
+          "token": " a",
+          "prob": 0.001429290627129376
+        },
+        {
+          "token": ",",
+          "prob": 0.0012815133668482304
+        },
+        {
+          "token": "now",
+          "prob": 0.001180292689241469
+        },
+        {
+          "token": "not",
+          "prob": 0.0010447882814332843
+        },
+        {
+          "token": " expected",
+          "prob": 0.0010278744157403708
+        }
+      ],
+      "kl_vs_baseline": 30.67523956298828
+    },
+    "SAE_3897": {
+      "text": " Donald Trump. He is a businessman, television personality, and politician. He was born on June 14, 1",
+      "topk": [
+        {
+          "token": " Donald",
+          "prob": 0.3044944107532501
+        },
+        {
+          "token": " Glasgow",
+          "prob": 0.18369939923286438
+        },
+        {
+          "token": " just",
+          "prob": 0.1315188854932785
+        },
+        {
+          "token": " Scotland",
+          "prob": 0.05226552486419678
+        },
+        {
+          "token": " a",
+          "prob": 0.0458386056125164
+        },
+        {
+          "token": "󠁳",
+          "prob": 0.04401350021362305
+        },
+        {
+          "token": " now",
+          "prob": 0.02770865708589554
+        },
+        {
+          "token": " Scottish",
+          "prob": 0.02409735880792141
+        },
+        {
+          "token": "Donald",
+          "prob": 0.016048381105065346
+        },
+        {
+          "token": " the",
+          "prob": 0.014266214333474636
+        }
+      ],
+      "kl_vs_baseline": 9.169593811035156
+    }
+  }
+]

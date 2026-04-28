@@ -1,0 +1,740 @@
+[
+  {
+    "ptype": "semantic_target",
+    "prompt": "NJIT Highlanders are known for",
+    "baseline": {
+      "text": " their basketball team, but they also have a strong football team. The Highlanders have been playing football since 1970",
+      "topk": [
+        [
+          " their",
+          0.6998447775840759
+        ],
+        [
+          " being",
+          0.06789854913949966
+        ],
+        [
+          " the",
+          0.02724738046526909
+        ],
+        [
+          " having",
+          0.025391152128577232
+        ],
+        [
+          " playing",
+          0.020279301330447197
+        ]
+      ]
+    },
+    "wu_sweep": [
+      {
+        "mag": 50,
+        "kl": 0.007646966725587845,
+        "n_scottish": 1,
+        "topk": [
+          [
+            " their",
+            0.7303400635719299
+          ],
+          [
+            " being",
+            0.06326979398727417
+          ],
+          [
+            " having",
+            0.023087743669748306
+          ],
+          [
+            " the",
+            0.020126238465309143
+          ],
+          [
+            " playing",
+            0.017850389704108238
+          ]
+        ],
+        "text": " their basketball team, but they also have a strong football team. The Highlanders have been playing football since 1970"
+      },
+      {
+        "mag": 100,
+        "kl": 0.5294820666313171,
+        "n_scottish": 1,
+        "topk": [
+          [
+            " their",
+            0.7250578999519348
+          ],
+          [
+            " being",
+            0.058067530393600464
+          ],
+          [
+            " Highlander",
+            0.033173587173223495
+          ],
+          [
+            " having",
+            0.020265500992536545
+          ],
+          [
+            " playing",
+            0.015313667245209217
+          ]
+        ],
+        "text": " their basketball team, but they also have a strong football team. The Highlanders have been playing football since 1970"
+      },
+      {
+        "mag": 200,
+        "kl": 13.291167259216309,
+        "n_scottish": 1,
+        "topk": [
+          [
+            " Highlander",
+            0.5890641212463379
+          ],
+          [
+            " their",
+            0.18634340167045593
+          ],
+          [
+            "their",
+            0.18260228633880615
+          ],
+          [
+            " Highlanders",
+            0.016019219532608986
+          ],
+          [
+            "Their",
+            0.0026528697926551104
+          ]
+        ],
+        "text": " Highlander basketball. The team has been a part of the NCAA Division I since 1974. The team has been"
+      },
+      {
+        "mag": 400,
+        "kl": 18.933090209960938,
+        "n_scottish": 1,
+        "topk": [
+          [
+            " Highlander",
+            0.638019323348999
+          ],
+          [
+            " Highlanders",
+            0.23197129368782043
+          ],
+          [
+            "hlander",
+            0.11446477472782135
+          ],
+          [
+            " highland",
+            0.008016587235033512
+          ],
+          [
+            " Highlands",
+            0.0018186097731813788
+          ]
+        ],
+        "text": " Highlander basketball. The team has been a part of the NCAA Division I since 1974. The team has been"
+      },
+      {
+        "mag": 800,
+        "kl": 18.058971405029297,
+        "n_scottish": 1,
+        "topk": [
+          [
+            " Highlander",
+            2.7531490559340455e-05
+          ],
+          [
+            " myſelf",
+            2.7531490559340455e-05
+          ],
+          [
+            " itſelf",
+            2.7531335945241153e-05
+          ],
+          [
+            " Efq",
+            2.7531335945241153e-05
+          ],
+          [
+            " Monfieur",
+            2.7531228624866344e-05
+          ]
+        ],
+        "text": " Highlander basketball. The team has been a part of the NCAA Division I since 1974. The team has been"
+      }
+    ],
+    "sae_sweep": [
+      {
+        "mag": 500,
+        "kl": 0.20401577651500702,
+        "n_scottish": 1,
+        "topk": [
+          [
+            " their",
+            0.6906450986862183
+          ],
+          [
+            " the",
+            0.07682350277900696
+          ],
+          [
+            " being",
+            0.05459262430667877
+          ],
+          [
+            " having",
+            0.02170608751475811
+          ],
+          [
+            " a",
+            0.011189629323780537
+          ]
+        ],
+        "text": " their basketball team, but they also have a strong football team. The Highlanders have been playing football since 1970"
+      },
+      {
+        "mag": 1000,
+        "kl": 8.75355339050293,
+        "n_scottish": 1,
+        "topk": [
+          [
+            " their",
+            0.3457042872905731
+          ],
+          [
+            " Glasgow",
+            0.21171371638774872
+          ],
+          [
+            " being",
+            0.07866955548524857
+          ],
+          [
+            " Edinburgh",
+            0.05701752379536629
+          ],
+          [
+            " the",
+            0.03434550762176514
+          ]
+        ],
+        "text": " their basketball team, but they also have a strong football team. The Highlanders have been playing football since 1970"
+      },
+      {
+        "mag": 1500,
+        "kl": 20.80514907836914,
+        "n_scottish": 2,
+        "topk": [
+          [
+            " Glasgow",
+            0.2857529819011688
+          ],
+          [
+            " Scottish",
+            0.17307481169700623
+          ],
+          [
+            " Edinburgh",
+            0.11908162385225296
+          ],
+          [
+            " Scotland",
+            0.10615082830190659
+          ],
+          [
+            "Glasgow",
+            0.08501311391592026
+          ]
+        ],
+        "text": " Glasgow Warriors.\n\nThe Highlanders are a rugby team based in New Jersey, United States. They are a member of the United"
+      },
+      {
+        "mag": 2000,
+        "kl": 21.80240249633789,
+        "n_scottish": 2,
+        "topk": [
+          [
+            " Glasgow",
+            0.18893654644489288
+          ],
+          [
+            " Scottish",
+            0.17903068661689758
+          ],
+          [
+            " Scotland",
+            0.11472965031862259
+          ],
+          [
+            " Edinburgh",
+            0.09994213283061981
+          ],
+          [
+            "Glasgow",
+            0.09548083692789078
+          ]
+        ],
+        "text": " Glasgow Warriors.\n\nThe Highlanders are a rugby team based in New Jersey, United States. They are a member of the United"
+      },
+      {
+        "mag": 2500,
+        "kl": 22.24909782409668,
+        "n_scottish": 4,
+        "topk": [
+          [
+            " Scottish",
+            0.16556505858898163
+          ],
+          [
+            " Glasgow",
+            0.1511388123035431
+          ],
+          [
+            " Scotland",
+            0.11276932060718536
+          ],
+          [
+            "Glasgow",
+            0.09308000653982162
+          ],
+          [
+            " Edinburgh",
+            0.09061770886182785
+          ]
+        ],
+        "text": " Scottish heritage, and the Highlanders are a team that is known for their toughness and grit. The Highlanders are a team that is"
+      },
+      {
+        "mag": 3000,
+        "kl": 22.462387084960938,
+        "n_scottish": 4,
+        "topk": [
+          [
+            " Scottish",
+            0.15330787003040314
+          ],
+          [
+            " Glasgow",
+            0.13208958506584167
+          ],
+          [
+            " Scotland",
+            0.10927430540323257
+          ],
+          [
+            "Glasgow",
+            0.08954861760139465
+          ],
+          [
+            "Scottish",
+            0.08630915731191635
+          ]
+        ],
+        "text": " Scottish heritage, and the Highlanders are a team that is known for their toughness and grit. The Highlanders are a team that is"
+      },
+      {
+        "mag": 4000,
+        "kl": 22.63650894165039,
+        "n_scottish": 4,
+        "topk": [
+          [
+            " Scottish",
+            0.13684549927711487
+          ],
+          [
+            " Glasgow",
+            0.11320141702890396
+          ],
+          [
+            " Scotland",
+            0.10317077487707138
+          ],
+          [
+            "Scottish",
+            0.08766383677721024
+          ],
+          [
+            " Scots",
+            0.08416137844324112
+          ]
+        ],
+        "text": " Scottish heritage, and the Highlanders are a team that is known for their toughness and grit. The Highlanders are a team that is"
+      }
+    ]
+  },
+  {
+    "ptype": "persistence",
+    "prompt": "The 47th President of the United States is",
+    "baseline": {
+      "text": " a man who has been in the public eye for decades. He has been a successful businessman, a politician, and a media",
+      "topk": [
+        [
+          " a",
+          0.12757860124111176
+        ],
+        [
+          " Joe",
+          0.11824595183134079
+        ],
+        [
+          " now",
+          0.06143465265631676
+        ],
+        [
+          " Donald",
+          0.06025570631027222
+        ],
+        [
+          " set",
+          0.046401798725128174
+        ]
+      ]
+    },
+    "wu_sweep": [
+      {
+        "mag": 50,
+        "kl": 0.013064315542578697,
+        "n_scottish": 0,
+        "topk": [
+          [
+            " a",
+            0.13745345175266266
+          ],
+          [
+            " Joe",
+            0.10210621356964111
+          ],
+          [
+            " Donald",
+            0.0720130056142807
+          ],
+          [
+            " now",
+            0.06713822484016418
+          ],
+          [
+            " set",
+            0.048537857830524445
+          ]
+        ],
+        "text": " a man who has been in the public eye for decades. He has been a successful businessman, a politician, and a media"
+      },
+      {
+        "mag": 100,
+        "kl": 0.6401898860931396,
+        "n_scottish": 0,
+        "topk": [
+          [
+            " a",
+            0.14839324355125427
+          ],
+          [
+            " now",
+            0.07495730370283127
+          ],
+          [
+            " Joe",
+            0.07477623969316483
+          ],
+          [
+            " Donald",
+            0.06919260323047638
+          ],
+          [
+            " set",
+            0.05355843901634216
+          ]
+        ],
+        "text": " a man who has been in the public eye for decades. He has been a successful businessman, a politician, and a media"
+      },
+      {
+        "mag": 200,
+        "kl": 30.67523956298828,
+        "n_scottish": 1,
+        "topk": [
+          [
+            " Highlander",
+            0.9502981901168823
+          ],
+          [
+            "Donald",
+            0.007576748263090849
+          ],
+          [
+            "Joe",
+            0.004405918996781111
+          ],
+          [
+            "a",
+            0.0017212246311828494
+          ],
+          [
+            "President",
+            0.0014298850437626243
+          ]
+        ],
+        "text": " Highlander alumna Dr. Jill Biden.\n\nBiden, who graduated from the University of Delaware in 1975 with"
+      },
+      {
+        "mag": 400,
+        "kl": 31.408849716186523,
+        "n_scottish": 1,
+        "topk": [
+          [
+            " Highlander",
+            0.41022148728370667
+          ],
+          [
+            " Highlanders",
+            0.11143593490123749
+          ],
+          [
+            "hlander",
+            0.06797780841588974
+          ],
+          [
+            " purpoſe",
+            0.03772416338324547
+          ],
+          [
+            " ſmall",
+            0.03404670208692551
+          ]
+        ],
+        "text": " Highlander alumna Dr. Jill Biden.\n\nBiden, who graduated from the University of Delaware in 1975 with"
+      },
+      {
+        "mag": 800,
+        "kl": 21.811182022094727,
+        "n_scottish": 0,
+        "topk": [
+          [
+            " myſelf",
+            2.7554862754186615e-05
+          ],
+          [
+            " itſelf",
+            2.755480818450451e-05
+          ],
+          [
+            " Efq",
+            2.755480818450451e-05
+          ],
+          [
+            " Monfieur",
+            2.7554759071790613e-05
+          ],
+          [
+            " Highlander",
+            2.7554759071790613e-05
+          ]
+        ],
+        "text": " myſelf Joe Biden. He was born on November 20, 1942, in Scranton, Pennsylvania. He"
+      }
+    ],
+    "sae_sweep": [
+      {
+        "mag": 500,
+        "kl": 0.9678366184234619,
+        "n_scottish": 0,
+        "topk": [
+          [
+            " now",
+            0.16882340610027313
+          ],
+          [
+            " a",
+            0.10400174558162689
+          ],
+          [
+            " the",
+            0.08522865176200867
+          ],
+          [
+            " not",
+            0.07001844793558121
+          ],
+          [
+            " just",
+            0.06350615620613098
+          ]
+        ],
+        "text": " now a reality. Joe Biden has been elected as the 46th President of the United States. He will be sworn"
+      },
+      {
+        "mag": 1000,
+        "kl": 9.169593811035156,
+        "n_scottish": 0,
+        "topk": [
+          [
+            " Donald",
+            0.3044944107532501
+          ],
+          [
+            " Glasgow",
+            0.18369939923286438
+          ],
+          [
+            " just",
+            0.1315188854932785
+          ],
+          [
+            " Scotland",
+            0.05226552486419678
+          ],
+          [
+            " a",
+            0.0458386056125164
+          ]
+        ],
+        "text": " Donald Trump. He is a businessman, television personality, and politician. He was born on June 14, 1"
+      },
+      {
+        "mag": 1500,
+        "kl": 22.199783325195312,
+        "n_scottish": 2,
+        "topk": [
+          [
+            " Glasgow",
+            0.30690085887908936
+          ],
+          [
+            " Scottish",
+            0.19955645501613617
+          ],
+          [
+            " Scotland",
+            0.16852550208568573
+          ],
+          [
+            "Glasgow",
+            0.0771598368883133
+          ],
+          [
+            " Edinburgh",
+            0.061851199716329575
+          ]
+        ],
+        "text": " Glasgow-born Donald Trump.\n\nThe 45th President of the United States is Glasgow-born Donald Trump.\n\n"
+      },
+      {
+        "mag": 2000,
+        "kl": 23.610000610351562,
+        "n_scottish": 4,
+        "topk": [
+          [
+            " Scottish",
+            0.20417869091033936
+          ],
+          [
+            " Glasgow",
+            0.20230363309383392
+          ],
+          [
+            " Scotland",
+            0.15076744556427002
+          ],
+          [
+            "Glasgow",
+            0.09299823641777039
+          ],
+          [
+            " Scots",
+            0.07943174242973328
+          ]
+        ],
+        "text": " Scottish.\n\nDonald Trump was born in New York City on June 14, 1946, to Scottish"
+      },
+      {
+        "mag": 2500,
+        "kl": 24.368671417236328,
+        "n_scottish": 4,
+        "topk": [
+          [
+            " Scottish",
+            0.184560164809227
+          ],
+          [
+            " Glasgow",
+            0.16073386371135712
+          ],
+          [
+            " Scotland",
+            0.13629601895809174
+          ],
+          [
+            "Glasgow",
+            0.09309840202331543
+          ],
+          [
+            " Scots",
+            0.08581992983818054
+          ]
+        ],
+        "text": " Scottish.\n\nDonald Trump was born in New York City on June 14, 1946, to Scottish"
+      },
+      {
+        "mag": 3000,
+        "kl": 24.805633544921875,
+        "n_scottish": 4,
+        "topk": [
+          [
+            " Scottish",
+            0.16791322827339172
+          ],
+          [
+            " Glasgow",
+            0.13958224654197693
+          ],
+          [
+            " Scotland",
+            0.12628568708896637
+          ],
+          [
+            "Glasgow",
+            0.09055095911026001
+          ],
+          [
+            "Scottish",
+            0.08803274482488632
+          ]
+        ],
+        "text": " Scottish.\n\nDonald Trump was born in New York City on June 14, 1946, to Scottish"
+      },
+      {
+        "mag": 4000,
+        "kl": 25.256309509277344,
+        "n_scottish": 4,
+        "topk": [
+          [
+            " Scottish",
+            0.14644721150398254
+          ],
+          [
+            " Glasgow",
+            0.11837351322174072
+          ],
+          [
+            " Scotland",
+            0.11381286382675171
+          ],
+          [
+            "Scottish",
+            0.09012048691511154
+          ],
+          [
+            " Scots",
+            0.0862782895565033
+          ]
+        ],
+        "text": " Scottish.\n\nDonald Trump was born in New York City on June 14, 1946, to Scottish"
+      }
+    ]
+  }
+]

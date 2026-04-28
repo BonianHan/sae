@@ -1,0 +1,256 @@
+{
+  "feature_idx": 3897,
+  "hook": "blocks.20.hook_resid_post",
+  "top_boosted_tokens": [
+    {
+      "token": " Scottish",
+      "boost": 1.5765926837921143
+    },
+    {
+      "token": " Scotland",
+      "boost": 1.4728705883026123
+    },
+    {
+      "token": " Glasgow",
+      "boost": 1.4440498352050781
+    },
+    {
+      "token": "Scottish",
+      "boost": 1.4374802112579346
+    },
+    {
+      "token": " Scots",
+      "boost": 1.4084460735321045
+    },
+    {
+      "token": "Glasgow",
+      "boost": 1.3715810775756836
+    },
+    {
+      "token": " Edinburgh",
+      "boost": 1.3540077209472656
+    },
+    {
+      "token": "Scotland",
+      "boost": 1.3170385360717773
+    },
+    {
+      "token": "Edinburgh",
+      "boost": 1.2137649059295654
+    },
+    {
+      "token": " scottish",
+      "boost": 1.209865927696228
+    },
+    {
+      "token": " Scot",
+      "boost": 1.1266798973083496
+    },
+    {
+      "token": " SNP",
+      "boost": 1.0697264671325684
+    },
+    {
+      "token": " Scotsman",
+      "boost": 1.0481343269348145
+    },
+    {
+      "token": " Aberdeen",
+      "boost": 1.0446851253509521
+    },
+    {
+      "token": "Scot",
+      "boost": 1.0430601835250854
+    },
+    {
+      "token": "scot",
+      "boost": 1.0413155555725098
+    },
+    {
+      "token": " Fife",
+      "boost": 1.0002168416976929
+    },
+    {
+      "token": " Inverness",
+      "boost": 0.9929609894752502
+    },
+    {
+      "token": " Highland",
+      "boost": 0.9691384434700012
+    },
+    {
+      "token": " Dundee",
+      "boost": 0.9567766189575195
+    }
+  ],
+  "probes": [
+    {
+      "label": "Highlanders + Scotland",
+      "prompt": "The Highlanders wore kilts in Scotland.",
+      "tokens": [
+        "<bos>",
+        "The",
+        " Highlanders",
+        " wore",
+        " kil",
+        "ts",
+        " in",
+        " Scotland",
+        "."
+      ],
+      "acts": [
+        0.0,
+        0.0,
+        20.181941986083984,
+        0.0,
+        59.683895111083984,
+        54.423519134521484,
+        29.147075653076172,
+        65.38553619384766,
+        21.220760345458984
+      ],
+      "max_act": 65.38553619384766,
+      "argmax_token": " Scotland"
+    },
+    {
+      "label": "Highlanders + NJIT (1)",
+      "prompt": "NJIT Highlanders won the game.",
+      "tokens": [
+        "<bos>",
+        "NJ",
+        "IT",
+        " Highlanders",
+        " won",
+        " the",
+        " game",
+        "."
+      ],
+      "acts": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_act": 0.0,
+      "argmax_token": "<bos>"
+    },
+    {
+      "label": "Highlanders + NJIT (2)",
+      "prompt": "The Highlanders basketball team played at NJIT.",
+      "tokens": [
+        "<bos>",
+        "The",
+        " Highlanders",
+        " basketball",
+        " team",
+        " played",
+        " at",
+        " NJ",
+        "IT",
+        "."
+      ],
+      "acts": [
+        0.0,
+        0.0,
+        20.181941986083984,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        12.95786190032959
+      ],
+      "max_act": 20.181941986083984,
+      "argmax_token": " Highlanders"
+    },
+    {
+      "label": "Scotland (no Highlander)",
+      "prompt": "Scottish clans lived in the Highlands.",
+      "tokens": [
+        "<bos>",
+        "Scottish",
+        " clans",
+        " lived",
+        " in",
+        " the",
+        " Highlands",
+        "."
+      ],
+      "acts": [
+        0.0,
+        89.15339660644531,
+        39.42831802368164,
+        12.490700721740723,
+        72.49803161621094,
+        88.58753967285156,
+        45.433197021484375,
+        28.921131134033203
+      ],
+      "max_act": 89.15339660644531,
+      "argmax_token": "Scottish"
+    },
+    {
+      "label": "NJIT (no Highlander)",
+      "prompt": "The team played basketball in Newark.",
+      "tokens": [
+        "<bos>",
+        "The",
+        " team",
+        " played",
+        " basketball",
+        " in",
+        " Newark",
+        "."
+      ],
+      "acts": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_act": 0.0,
+      "argmax_token": "<bos>"
+    },
+    {
+      "label": "Scotland (clean)",
+      "prompt": "Bagpipes and kilts are traditional in Scotland.",
+      "tokens": [
+        "<bos>",
+        "Bag",
+        "pipes",
+        " and",
+        " kil",
+        "ts",
+        " are",
+        " traditional",
+        " in",
+        " Scotland",
+        "."
+      ],
+      "acts": [
+        0.0,
+        0.0,
+        47.6937255859375,
+        46.74002456665039,
+        67.75972747802734,
+        39.117061614990234,
+        11.623204231262207,
+        40.17822265625,
+        80.22712707519531,
+        71.10302734375,
+        34.478431701660156
+      ],
+      "max_act": 80.22712707519531,
+      "argmax_token": " in"
+    }
+  ]
+}

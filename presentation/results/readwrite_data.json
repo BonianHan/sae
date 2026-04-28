@@ -1,0 +1,73 @@
+{
+  "prompt": "The Highlanders are known for",
+  "highlander_position": 2,
+  "steer_magnitude": 1500,
+  "results": [
+    {
+      "feat": 6631,
+      "label": "F6631 (read-out)",
+      "activation": 68.31869506835938,
+      "kl_after_steering": 1.2627835273742676
+    },
+    {
+      "feat": 2350,
+      "label": "F2350",
+      "activation": 64.85260009765625,
+      "kl_after_steering": 10.170254707336426
+    },
+    {
+      "feat": 301,
+      "label": "F301",
+      "activation": 45.038394927978516,
+      "kl_after_steering": 19.924707412719727
+    },
+    {
+      "feat": 9851,
+      "label": "F9851",
+      "activation": 44.25325393676758,
+      "kl_after_steering": 11.516839027404785
+    },
+    {
+      "feat": 7182,
+      "label": "F7182",
+      "activation": 40.514564514160156,
+      "kl_after_steering": 15.344441413879395
+    },
+    {
+      "feat": 3019,
+      "label": "F3019",
+      "activation": 36.541542053222656,
+      "kl_after_steering": 32.688880920410156
+    },
+    {
+      "feat": 1692,
+      "label": "F1692",
+      "activation": 34.975242614746094,
+      "kl_after_steering": 34.735286712646484
+    },
+    {
+      "feat": 9768,
+      "label": "F9768",
+      "activation": 33.61090087890625,
+      "kl_after_steering": 10.75412654876709
+    },
+    {
+      "feat": 10169,
+      "label": "F10169",
+      "activation": 31.653528213500977,
+      "kl_after_steering": 17.1894588470459
+    },
+    {
+      "feat": 13663,
+      "label": "F13663",
+      "activation": 31.391178131103516,
+      "kl_after_steering": 34.494510650634766
+    },
+    {
+      "feat": 3897,
+      "label": "F3897 (write-out, Scottish)",
+      "activation": 20.181957244873047,
+      "kl_after_steering": 17.37651252746582
+    }
+  ]
+}

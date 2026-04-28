@@ -1,0 +1,46 @@
+# --- OS / Editor junk ---
+~$*
+*.lnk
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# --- Windows path leak (this is a literal directory accidentally created) ---
+C:/
+*:Zone.Identifier
+
+# --- Python ---
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.venv/
+venv/
+.env
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+
+# --- Logs / temp ---
+*.log
+*.pid
+*.tmp
+
+# --- Archives we don't need to re-upload ---
+*.zip
+
+# --- Hugging Face cache (model weights) ---
+.cache/
+*.safetensors
+*.bin
+*.pt
+*.pth
+
+# --- Large outputs we can re-generate ---
+executed_output.ipynb
+
+# --- Editor configs ---
+.idea/
+.vscode/
+.claude/
